@@ -1,0 +1,33 @@
+# Build directories
+build/
+build-*/
+out/
+CMakeLists.txt.user
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# Compiled binaries & objects
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.moc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.user
+
+# Generated test outputs (keep test_assets scripts)
+test_assets/*.png
+test_assets/*.csv
